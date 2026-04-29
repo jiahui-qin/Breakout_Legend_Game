@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  background-color: #030014;
+  color: #E0E7FF;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Paddle glow */
+.paddle-glow {
+  box-shadow: 0 0 16px 4px #7C3AED, 0 0 32px 8px rgba(124, 58, 237, 0.4);
+}
+
+/* Ball glow */
+.ball-glow {
+  box-shadow: 0 0 12px 4px #E0E7FF, 0 0 24px 8px rgba(224, 231, 255, 0.3);
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Splitter pulse animation */
+@keyframes splitter-pulse {
+  0%, 100% { box-shadow: 0 0 8px 2px #D97706, 0 0 16px 4px rgba(217, 119, 6, 0.4); }
+  50% { box-shadow: 0 0 16px 6px #D97706, 0 0 32px 12px rgba(217, 119, 6, 0.6); }
+}
+
+.splitter-brick {
+  animation: splitter-pulse 1.2s ease-in-out infinite;
+}
+
+/* Focus ring */
+button:focus-visible {
+  outline: 2px solid #6366F1;
+  outline-offset: 2px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.05);
+}
+::-webkit-scrollbar-thumb {
+  background: #6366F1;
+  border-radius: 3px;
+}
