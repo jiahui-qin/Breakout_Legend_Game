@@ -1,7 +1,7 @@
 {
   "name": "breakout-legend",
   "framework": "vite",
-  "buildCommand": "echo skip",
+  "buildCommand": "npx vite build",
   "outputDirectory": "dist",
   "installCommand": "npm install",
   "functionDirectory": "edge-functions",
